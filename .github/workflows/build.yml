@@ -96,6 +96,8 @@ jobs:
         run: pnpm install
 
       - name: Build TypeScript
+        env:
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
         run: pnpm --filter 2someone-desktop build
 
       - name: Import signing certificate
@@ -281,6 +283,8 @@ jobs:
         run: pnpm install
 
       - name: Build TypeScript
+        env:
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
         run: pnpm --filter 2someone-desktop build
 
       - name: Build Windows
@@ -324,6 +328,8 @@ jobs:
         run: pnpm install
 
       - name: Build TypeScript
+        env:
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
         run: pnpm --filter 2someone-desktop build
 
       - name: Build Linux
